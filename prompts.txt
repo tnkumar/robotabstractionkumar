@@ -1,0 +1,11 @@
+prompts.txt
+Create REACT app with fast API backend that controls all capabilities of Tiago++
+Allow the ability with 2 Tiago++
+Create a shell script that will start backend frontend and the application
+
+the script should also run frontend backend and start the application as well. Create README for user
+
+Find python controllers for Tiago++ for webots from internet and add the capabilities to tiago bridge controller. Modify the REACT UI to exercise all capabilities
+
+Create capability in UI to give quick commands such as "Move Forward" "turn left"
+Also, for starting application, explicitly open http://127.0.0.1:5173

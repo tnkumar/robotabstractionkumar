@@ -1,0 +1,42 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/pal_robotics/tiagopp/protos/Tiago++.proto"
+
+WorldInfo {
+  title "Two Tiago++ API Control World"
+}
+
+Viewpoint {
+  orientation 0.0006 0.0662 0.9978 1.5697
+  position 0.0 -8.5 5.0
+}
+
+TexturedBackground {
+}
+
+TexturedBackgroundLight {
+}
+
+RectangleArena {
+  floorSize 14 14
+  wallHeight 0.8
+}
+
+Tiago++ {
+  translation -2 0 0.095
+  rotation 0 0 1 0
+  name "TIAGo++_1"
+  controller "tiago_bridge"
+  customData "tiago_1"
+}
+
+Tiago++ {
+  translation 2 0 0.095
+  rotation 0 0 1 3.14159
+  name "TIAGo++_2"
+  controller "tiago_bridge"
+  customData "tiago_2"
+}

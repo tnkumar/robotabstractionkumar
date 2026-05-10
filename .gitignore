@@ -1,0 +1,14 @@
+.DS_Store
+*.pyc
+__pycache__/
+*.py[cod]
+.Python
+.env
+.venv/
+venv/
+**/backend/.venv/
+**/node_modules/
+**/frontend/dist/
+**/frontend/.vite/
+*.log
+/tmp/
